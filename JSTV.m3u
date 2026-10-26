@@ -62,7 +62,7 @@ http://192.168.123.1:8888/rtp/239.49.0.9:8064
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://11.112114.xyz/logo/CGTN.png" group-title="央视",CGTN英语
 http://192.168.123.1:8888/rtp/239.49.1.9:6000
 #EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" tvg-logo="https://11.112114.xyz/logo/重温经典.png" group-title="央视",重温经典
-http://219.139.43.49:44444/hls/5/index.m3u8
+http://8.138.7.223/tv/cwjd.php
 #EXTINF:-1 tvg-id="CCTV" tvg-name="CCTV4K" tvg-logo="https://11.112114.xyz/logo/CCTV4K.png" group-title="央视",CCTV4K
 http://192.168.123.1:8888/rtp/239.49.0.82:8000
 #EXTINF:-1 tvg-id="中央新影中学生" tvg-name="中央新影中学生" tvg-logo="https://11.112114.xyz/logo/中央新影中学生.png" group-title="央视",中央新影中学生
